@@ -1,15 +1,125 @@
 # Insight Dashboard 2.0
 
-Projeto demonstrativo de portfólio: painel gerencial responsivo em HTML, CSS e JavaScript, com dados sintéticos independentes. Não representa nenhuma instituição real.
+**Data Analytics · Business Intelligence · Front-end · UI/UX**
 
-## Executar
-Abra index.html no navegador. Não requer instalação nem conexão.
+[![Demo](https://img.shields.io/badge/Demo-GitHub%20Pages-087E83)](https://matheus619silva.github.io/insight-dashboard/) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black) ![Dados](https://img.shields.io/badge/Dados-Fictícios-087E83)
 
-## Recursos
-Nove capítulos, rankings com busca e filtros, gráficos mensais e acumulados, modo claro/escuro, tela cheia e impressão.
+Painel gerencial interativo para exploração de indicadores operacionais, desenvolvido como projeto de portfólio com apoio de inteligência artificial. A proposta é transformar informações dispersas em uma experiência de consulta centralizada, visual e intuitiva.
+
+- **[Demonstração online](https://matheus619silva.github.io/insight-dashboard/)**
+- **[Código-fonte](https://github.com/matheus619silva/insight-dashboard)**
+
+> Projeto demonstrativo. Os dados e as unidades apresentados são fictícios e não representam resultados de organizações reais.
+
+## Objetivos
+
+- Centralizar indicadores de diferentes áreas em uma interface única.
+- Demonstrar visualização de dados, desenvolvimento web e organização de informações.
+- Facilitar a exploração de resultados por meio de gráficos, tabelas e filtros.
+- Aplicar conceitos de design responsivo e experiência do usuário.
+
+## Funcionalidades
+
+- Navegação por nove capítulos numerados, com indicador de progresso da rolagem.
+- Cartões de indicadores, gráficos de barras e tabelas de resultados.
+- Ranking de catálogo com pesquisa, filtro de unidades ativas e classificação por materiais, serviços ou total.
+- Visualização mensal e acumulada nas seções WhatsApp, Fornecedores e Sprints.
+- Alternância entre temas claro e escuro.
+- Modo apresentação em tela cheia, quando suportado pelo navegador.
+- Impressão e opção de salvar em PDF pelo navegador.
+- Transições visuais e respeito à preferência de movimento reduzido.
+- Execução local sem instalação de dependências.
+
+## Áreas do painel
+
+| Capítulo | Área | Conteúdo |
+| --- | --- | --- |
+| 01 | Visão geral | Indicadores consolidados e canais de atendimento |
+| 02 | Processos | Tramitação, documentos e comparativo entre equipes |
+| 03 | Catálogo | Materiais, serviços, situações e ranking filtrável |
+| 04 | WhatsApp | Atendimentos, mensagens, assuntos e evolução mensal |
+| 05 | E-mail e Help desk | Volumes e assuntos dos chamados |
+| 06 | Fornecedores | Cadastros, perfil e evolução mensal |
+| 07 | Sprints | Entregas, confirmações e cronograma |
+| 08 | Publicações | Registros, modalidades, situações e ranking |
+| 09 | Planejamento | Planos em execução e ranking por unidade |
+
+## Tecnologias
+
+| Tecnologia | Aplicação |
+| --- | --- |
+| HTML5 | Estrutura semântica da interface |
+| CSS3 | Layout, temas, responsividade e animações |
+| JavaScript (Vanilla) | Renderização, filtros, gráficos e interações |
+| Git e GitHub | Versionamento e disponibilização do código |
+| GitHub Pages | Hospedagem estática |
+
+## Arquitetura e organização
+
+A versão 2.0 utiliza uma arquitetura estática, sem servidor de aplicação, banco de dados ou API externa. HTML, CSS, JavaScript e dados demonstrativos estão reunidos em `index.html`.
+
+```text
+insight-dashboard/
+├── index.html    # Interface, estilos, lógica e dados
+└── README.md     # Documentação do projeto
+```
+
+Fluxo de funcionamento:
+
+```mermaid
+flowchart LR
+    A[Dados fictícios em JavaScript] --> B[Renderização de componentes]
+    B --> C[Indicadores, gráficos e tabelas]
+    D[Interação do usuário] --> E[Filtros e navegação]
+    E --> C
+```
+
+As funções `cards`, `bars` e `table` constroem os componentes de visualização. `ranking()` aplica os filtros do catálogo; `drawMonth()` alterna entre séries mensais e acumuladas; `show()` controla a navegação. `theme()` alterna o tema e `present()` aciona o modo de apresentação.
+
+## Como executar localmente
+
+```bash
+git clone https://github.com/matheus619silva/insight-dashboard.git
+cd insight-dashboard
+```
+
+Abra `index.html` em um navegador moderno. Não é necessário instalar Node.js, executar um build ou configurar um banco de dados. Também é possível baixar o repositório em ZIP, extrair os arquivos e abrir o HTML.
+
+## Como utilizar
+
+1. Clique em **Explorar resultados** para acessar os indicadores.
+2. Navegue pelos capítulos usando o menu ou os botões de navegação.
+3. Na seção Catálogo, utilize a pesquisa e os filtros para explorar o ranking.
+4. Nas séries temporais disponíveis, alterne entre Mensal e Acumulado.
+5. Use os controles superiores para alternar o tema, apresentar em tela cheia ou imprimir/salvar em PDF.
+
+## Dados e privacidade
+
+O cenário simula o período de janeiro a novembro de 2026. Os dados são incorporados ao JavaScript para fins educacionais e demonstrativos. Não há autenticação, integração com sistemas operacionais reais nem persistência em banco de dados. Os indicadores representam métricas de naturezas diferentes e não devem ser somados indiscriminadamente.
 
 ## Publicação
-Envie index.html e README.md a um repositório GitHub. Em Settings > Pages, selecione a branch main e a pasta raiz.
 
-## Dados e direitos
-Todos os valores e unidades são fictícios. Antes de publicar código adaptado de trabalho institucional, confirme a autorização e titularidade aplicáveis.
+O projeto é hospedado pelo GitHub Pages, com publicação a partir da branch `main`, na pasta `/ (root)`. Para publicar uma cópia, configure essa origem em **Settings → Pages**.
+
+## Evoluções planejadas
+
+- Separar estilos, lógica e dados em arquivos independentes.
+- Implementar validações automáticas de consistência dos indicadores.
+- Adicionar testes automatizados de interface e acessibilidade.
+- Permitir importação de bases demonstrativas em CSV ou JSON.
+- Criar comparação entre períodos e edições anuais.
+
+## Limitações da versão atual
+
+Os dados são estáticos e não são atualizados em tempo real. O projeto não é uma plataforma de BI conectada a fontes externas. A disponibilidade de tela cheia e impressão depende do navegador. A validação automatizada dos dados e os testes completos em múltiplos navegadores ainda são melhorias planejadas.
+
+## Autor
+
+**Matheus Silva** — projeto de portfólio desenvolvido com apoio de inteligência artificial.
+
+- [GitHub](https://github.com/matheus619silva)
+- [LinkedIn](https://www.linkedin.com/in/matheus-silva-sec/)
+
+## Licença
+
+A licença de reutilização ainda não foi definida. A disponibilidade pública do repositório não implica autorização irrestrita de reutilização do código.
