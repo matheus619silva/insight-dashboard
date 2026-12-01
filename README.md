@@ -1,3 +1,9 @@
+<img width="1153" height="888" alt="06-suppliers" src="https://github.com/user-attachments/assets/11e21bdb-c732-494f-b366-addc256803ae" />
+<img width="1147" height="885" alt="05-whatsapp" src="https://github.com/user-attachments/assets/b7f6b742-9bb6-4ad4-a39b-137e195a708b" />
+<img width="1146" height="887" alt="04-catalog" src="https://github.com/user-attachments/assets/60bebd8e-59a3-4cc1-a992-ecb3f9a4eb75" />
+<img width="1151" height="838" alt="03-processes" src="https://github.com/user-attachments/assets/9162f398-695b-4d22-908f-a7a10cfce704" />
+<img width="1153" height="776" alt="02-overview" src="https://github.com/user-attachments/assets/e0c91156-579b-42cd-8396-a1c84c96c54f" />
+<img width="1152" height="884" alt="01-home" src="https://github.com/user-attachments/assets/6d5d29ac-b956-452f-a006-9cf4a3da652e" />
 # Insight Dashboard 2.0
 
 **Data Analytics · Business Intelligence · Front-end · UI/UX**
@@ -123,3 +129,22 @@ Os dados são estáticos e não são atualizados em tempo real. O projeto não �
 ## Licença
 
 A licença de reutilização ainda não foi definida. A disponibilidade pública do repositório não implica autorização irrestrita de reutilização do código.
+## Capturas de tela
+
+### Tela inicial
+![Tela inicial](01-home.png)
+
+### Visão geral
+![Visão geral](02-overview.png)
+
+### Gestão de processos
+![Processos](03-processes.png)
+
+### Catálogo e rankings
+![Catálogo](04-catalog.png)
+
+### Indicadores de atendimento
+![WhatsApp](05-whatsapp.png)
+
+### Gestão de fornecedores
+![Fornecedores](06-suppliers.png)
