@@ -8,6 +8,7 @@
 
 **Data Analytics · Business Intelligence · Front-end · UI/UX**
 
+
 [![Demo](https://img.shields.io/badge/Demo-GitHub%20Pages-087E83)](https://matheus619silva.github.io/insight-dashboard/) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black) ![Dados](https://img.shields.io/badge/Dados-Fictícios-087E83)
 
 Painel gerencial interativo para exploração de indicadores operacionais, desenvolvido como projeto de portfólio com apoio de inteligência artificial. A proposta é transformar informações dispersas em uma experiência de consulta centralizada, visual e intuitiva.
@@ -132,6 +133,7 @@ A licença de reutilização ainda não foi definida. A disponibilidade pública
 ## Capturas de tela
 
 ### Tela inicial
+
 ![Tela inicial](01-home.png)
 
 ### Visão geral
