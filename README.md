@@ -150,3 +150,12 @@ A licença de reutilização ainda não foi definida. A disponibilidade pública
 
 ### Gestão de fornecedores
 ![Fornecedores](06-suppliers.png)
+
+## Insight 3.0 — branch de desenvolvimento
+
+- Exportação CSV das séries mensais, processada no navegador.
+- Refinamentos visuais e rótulos acessíveis nos filtros.
+- Validação de consistência: compara totais declarados com séries e agregações; divergências são sinalizadas, não corrigidas automaticamente.
+- Política de segurança em `SECURITY.md`.
+
+A demonstração pública continua na versão da branch main. Testes de navegador e revisão dos indicadores ainda são necessários.
